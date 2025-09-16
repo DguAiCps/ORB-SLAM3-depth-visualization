@@ -71,6 +71,7 @@ lib/
 
 cmake_modules/
 cmake-build-debug/
+cmake_test/
 
 ExecMean.txt
 SessionInfo.txt

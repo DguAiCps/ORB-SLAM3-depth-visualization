@@ -102,6 +102,9 @@ public:
     int GetNumberDataset();
     int GetMatchesInliers();
 
+    Sophus::SE3f GetVelocity() { return mVelocity; };
+    bool HasVelocity() const { return mbVelocity; };
+
     //DEBUG
     void SaveSubTrajectory(string strNameFile_frames, string strNameFile_kf, string strFolder="");
     void SaveSubTrajectory(string strNameFile_frames, string strNameFile_kf, Map* pMap);
